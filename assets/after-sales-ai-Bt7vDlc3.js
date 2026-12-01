@@ -1,0 +1,1 @@
+import{t as e}from"./after-sales-client-aaLfNZa3.js";var t=(t,n={})=>e(`/ai`+t,n),n=e=>!!e&&[`queued`,`running`].includes(e.status);export{n,t};

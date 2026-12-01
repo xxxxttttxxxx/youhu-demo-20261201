@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-B6doAwFl.js";var n=e(t(),1);function r(e,t,r=300){let[i,a]=(0,n.useState)({value:e,scope:t});return(0,n.useEffect)(()=>{if(i.scope!==t){a({value:e,scope:t});return}if(i.value===e)return;let n=setTimeout(()=>a({value:e,scope:t}),r);return()=>clearTimeout(n)},[e,t,r,i.scope,i.value]),i.scope===t?i.value:e}export{r as t};

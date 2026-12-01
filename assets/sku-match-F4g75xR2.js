@@ -1,0 +1,1 @@
+var e=e=>String(e??``).normalize(`NFKC`).trim().toLowerCase(),t=e=>e===`exact`||e===`contains`;function n(n,r,i){let a=e(r);if(!a)return!0;if(i!==``&&!t(i))return!1;let o=e(n);return i===`exact`?o===a:o.includes(a)}export{n,e as r,t};

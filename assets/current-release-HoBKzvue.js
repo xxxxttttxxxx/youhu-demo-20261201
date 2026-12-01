@@ -1,0 +1,1 @@
+import{s as e}from"./app-availability-DAqOKeN1.js";var t=e({version:`2026.12.01.02`,date:`2026-12-01`,title:`独立演示副本`,highlights:[{tag:`演示`,title:`当前工作台界面`,description:`虚构数据，填写保存在此浏览器`}],changes:[`此演示使用独立样例。`]});export{t};

@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-B6doAwFl.js";var n=e(t(),1);function r(e,t=800){let[r,i]=(0,n.useState)({active:e,delayMs:t,visible:!1}),a=r.active===e&&r.delayMs===t;return a||i({active:e,delayMs:t,visible:!1}),(0,n.useEffect)(()=>{if(!e)return;let n=setTimeout(()=>i({active:e,delayMs:t,visible:!0}),t);return()=>clearTimeout(n)},[e,t]),e&&a&&r.visible}export{r as t};

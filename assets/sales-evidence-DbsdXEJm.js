@@ -1,0 +1,1 @@
+var e=e=>({known:`原表数值`,deduplicated:`同源重复已归并`,merged_main_sku:`渠道已归并主SKU`,recovered:`已从在库表补读`,default_zero:`缺失暂按0`,missing:`原表缺失`,conflict:`来源冲突或错误`})[e||``]||`原表依据`,t=e=>e.sources.map(e=>`${e.sheet} ${e.cell||Object.values(e.cells||{}).join(`、`)||`第${e.row}行`}${e.warehouse?`（${e.warehouse}）`:``}`).join(`；`);export{e as n,t};

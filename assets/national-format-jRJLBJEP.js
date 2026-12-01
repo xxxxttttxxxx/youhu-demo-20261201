@@ -1,0 +1,1 @@
+import{a as e}from"./number-format-C5OD4MCK.js";var t=(t,n=2)=>e(t),n=e=>({US:`美国`,UK:`英国`,CA:`加拿大`,AU:`澳洲`,DE:`德国`,FR:`法国`,RU:`俄罗斯`,JP:`日本`,MX:`墨西哥`})[e]||e;export{n,t};

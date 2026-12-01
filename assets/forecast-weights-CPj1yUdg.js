@@ -1,0 +1,1 @@
+function e(e,t){let n=[...t],r=e.findIndex(e=>e!=null&&Number.isFinite(e)&&e>0);if(r<0)return n;for(let i=0;i<e.length;i++)e[i]!=null&&e[i]!==0||(n[r]+=t[i],n[i]-=t[i]);return n}var t=`zero-and-missing-to-latest-positive-v2`,n=`missing-to-latest-observed-v1`;export{t as n,e as r,n as t};

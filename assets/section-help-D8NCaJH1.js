@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B6doAwFl.js";var t=e();function n({title:e=`使用说明`,children:n,className:r=``}){return(0,t.jsxs)(`details`,{className:`ui-help ${r}`,children:[(0,t.jsx)(`summary`,{children:e}),(0,t.jsx)(`div`,{className:`ui-help-content`,children:n})]})}export{n as t};

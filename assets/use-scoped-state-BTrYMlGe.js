@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-B6doAwFl.js";var n=e(t(),1);function r(e,t,r){let[i,a]=(0,n.useState)(null);return t?[i?.id===t?i.value:r,e=>a(n=>({id:t,value:typeof e==`function`?e(n?.id===t?n.value:r):e}))]:e}function i(e,t,n){return r([e[0],t=>e[1](typeof t==`function`?t(e[0]):t)],t,n)}export{r as n,i as t};

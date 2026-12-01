@@ -1,0 +1,1 @@
+var e=2e4,t=`youhu:read-revalidate`;function n(e,t,n){return e&&e!==t?`changed`:n?`recovered`:null}function r(e,t){return e===`changed`||e===`access`||t.length>0}function i(t,n=Math.random){return Math.round(Math.min(12e4,e*2**Math.max(0,t-1))*(.9+n()*.2))}export{n as i,i as n,r,t};

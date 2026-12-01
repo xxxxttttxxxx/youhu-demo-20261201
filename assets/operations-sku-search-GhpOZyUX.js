@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./sku-match-F4g75xR2.js";function n(n,r,i,a){let o=t(i);return o?n.some(t=>e(t,o,a))||r.some(e=>t(e).includes(o)):!0}export{n as t};

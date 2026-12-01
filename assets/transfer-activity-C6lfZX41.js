@@ -1,0 +1,1 @@
+var e=0,t=0;function n(n={}){let r=n.background===!0;r?t+=1:e+=1;let i=!1;return()=>{i||(i=!0,r?--t:--e)}}function r(n=!0){return e>0||n&&t>0}export{r as n,n as t};

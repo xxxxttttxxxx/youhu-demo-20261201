@@ -1,0 +1,1 @@
+import{t as e}from"./table-download-DKeO2-MG.js";function t(t,n){let r=[...new Set(n.flatMap(e=>Object.keys(e)))];e(t.replace(/[\\/:*?"<>|]/g,`_`)+`.xlsx`,r.length?r:[`内容`],n.map(e=>r.map(t=>e[t]!=null&&typeof e[t]==`object`?JSON.stringify(e[t]):e[t])))}function n(e,t,n,r={}){return Object.entries(n).map(([n,i])=>({内容:`本机草稿，未确认本机演示保存`,板块:e,记录:t,字段:r[n]||n,填写:i}))}export{n,t};

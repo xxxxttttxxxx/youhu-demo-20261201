@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-B6doAwFl.js";var n=e(t(),1);function r(e){let t,r=()=>t??=e().catch(e=>{throw t=void 0,e});return Object.assign((0,n.lazy)(r),{preload:r})}export{r as t};

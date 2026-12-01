@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B6doAwFl.js";var t=e();function n({children:e,controls:n}){return(0,t.jsxs)(`div`,{className:`table-column-heading`,children:[(0,t.jsx)(`span`,{className:`table-column-label`,children:e}),n&&(0,t.jsx)(`span`,{className:`table-column-controls`,children:n})]})}export{n as t};
