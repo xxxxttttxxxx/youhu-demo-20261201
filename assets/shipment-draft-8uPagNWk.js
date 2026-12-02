@@ -1,0 +1,1 @@
+import{n as e}from"./shipment-draft-CHKMoNxF.js";export{e as ShipmentDraftDialog};

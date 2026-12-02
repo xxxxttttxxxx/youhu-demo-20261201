@@ -1,0 +1,1 @@
+import{s as e}from"./app-availability-D5n0iL48.js";var t=e({version:`2026.12.02.10`,date:`2026-12-02`,title:`独立演示副本`,highlights:[{tag:`演示`,title:`当前工作台界面`,description:`虚构数据，填写保存在此浏览器`}],changes:[`此演示使用独立样例。`]});export{t};

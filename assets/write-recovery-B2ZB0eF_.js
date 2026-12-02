@@ -1,0 +1,1 @@
+import{t as e}from"./api-B9FT4mmw.js";function t(t){return!(t instanceof e)||t.code===`write_unconfirmed`||t.status===0||[401,408,429].includes(t.status)||t.status>=500}function n(e){return e&&e.dispatched!==!1&&(e.uncertain=!0),e}function r(e,n){return n.dispatched!==!1&&t(e)&&(n.uncertain=!0),n.dispatched===!1||n.uncertain===!0}export{n,r,t};

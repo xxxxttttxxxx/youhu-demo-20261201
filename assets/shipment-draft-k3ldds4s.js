@@ -1,1 +1,0 @@
-import{n as e}from"./shipment-draft-BjjzrTNA.js";export{e as ShipmentDraftDialog};
